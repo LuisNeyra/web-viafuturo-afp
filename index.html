@@ -1,0 +1,1111 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="VíaFuturo AFP — Tu mañana, claro desde hoy. Oficina virtual de autogestión previsional en Perú bajo regulación de la SBS.">
+  <title>VíaFuturo AFP | Tu mañana, claro desde hoy</title>
+  <link rel="icon" type="image/svg+xml" href="./assets/icons/logo.svg">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="./css/styles.css">
+  <link rel="stylesheet" href="./css/chatbot.css">
+
+  <script src="https://unpkg.com/lucide@0.468.0/dist/umd/lucide.min.js" defer></script>
+  <script src="./js/assistant-service.js" defer></script>
+  <script src="./js/chatbot.js" defer></script>
+  <script src="./js/main.js" defer></script>
+</head>
+<body>
+  <a href="#contenido-principal" class="skip-link">Saltar al contenido principal</a>
+
+  <!-- Barra superior de perfiles -->
+  <div class="top-strip">
+    <div class="container top-strip__inner">
+      <div class="top-strip__profiles" aria-label="Perfiles de navegación">
+        <a href="#personas" class="profile-pill is-active">Personas</a>
+        <a href="#empresas" class="profile-pill">Empresas</a>
+        <a href="#nosotros" class="profile-pill">Nosotros</a>
+      </div>
+      <div class="top-strip__meta">
+        <span>Supervisados por la SBS</span>
+        <span>•</span>
+        <span>San Martín de Porres, Lima</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Barra de navegación principal -->
+  <header class="navbar">
+    <div class="container navbar__inner">
+      <a href="#personas" class="brand" aria-label="VíaFuturo AFP Inicio">
+        <img src="./assets/icons/logo.svg" alt="Logo VíaFuturo AFP" class="brand__logo">
+        <div class="brand__text">
+          <span class="brand__name">VíaFuturo <span>AFP</span></span>
+          <span class="brand__slogan">Tu mañana, claro desde hoy</span>
+        </div>
+      </a>
+
+      <nav aria-label="Navegación principal">
+        <ul class="nav-links">
+          <li><a href="#multifondos">Multifondos</a></li>
+          <li><a href="#simulador">Simulador</a></li>
+          <li><a href="#empresas">Empresas</a></li>
+          <li><a href="#nosotros">Nosotros</a></li>
+          <li><a href="#preguntas">Preguntas</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <button type="button" class="btn btn-outline btn-sm" data-open-modal="modal-private">
+          <i data-lucide="user-check" width="16" height="16"></i>
+          Mi Cuenta / Zona Privada
+        </button>
+        <button type="button" class="btn btn-primary btn-sm" data-open-modal="modal-onboarding">
+          Afíliate o Traspásate
+        </button>
+      </div>
+
+      <button type="button" id="nav-toggle" class="nav-toggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="mobile-menu">
+        <i data-lucide="menu" width="22" height="22"></i>
+      </button>
+    </div>
+  </header>
+
+  <!-- Menú adaptable para móviles -->
+  <div id="mobile-menu" class="mobile-menu" aria-label="Menú móvil">
+    <ul class="mobile-menu__links">
+      <li><a href="#personas">Personas</a></li>
+      <li><a href="#multifondos">Multifondos y Servicios</a></li>
+      <li><a href="#simulador">Simulador de Pensión</a></li>
+      <li><a href="#empresas">Empresas (AFPnet)</a></li>
+      <li><a href="#nosotros">Nosotros y Beneficios</a></li>
+      <li><a href="#preguntas">Preguntas Frecuentes</a></li>
+    </ul>
+    <div class="mobile-menu__actions">
+      <button type="button" class="btn btn-outline" data-open-modal="modal-private">
+        Mi Cuenta / Zona Privada
+      </button>
+      <button type="button" class="btn btn-primary" data-open-modal="modal-onboarding">
+        Afíliate o Traspásate 100% Online
+      </button>
+    </div>
+  </div>
+
+  <main id="contenido-principal">
+    <!-- Hero Section -->
+    <section id="personas" class="hero">
+      <div class="container hero__grid">
+        <div>
+          <div class="hero__eyebrow">
+            <span class="hero__eyebrow-dot"></span>
+            Oficina Virtual Previsional • Regulada por la SBS
+          </div>
+          <h1 class="hero__title">
+            Tu mañana, <span>claro desde hoy</span>
+          </h1>
+          <p class="hero__desc">
+            Administra tu fondo de jubilación con total transparencia, rentabilidad competitiva y gestión 100% digital. Desde San Martín de Porres para trabajadores dependientes, independientes y empresas de todo el Perú.
+          </p>
+          <div class="hero__ctas">
+            <a href="#simulador" class="btn btn-primary btn-lg">
+              <i data-lucide="calculator" width="18" height="18"></i>
+              Simular mi pensión
+            </a>
+            <button type="button" class="btn btn-outline btn-lg" data-open-modal="modal-onboarding">
+              Afíliate o Traspásate
+            </button>
+          </div>
+          <div class="hero__trust">
+            <div>
+              <div class="hero__stat-value hero__stat-value--mint">+8.45%</div>
+              <div class="hero__stat-label">Rentabilidad Fondo 2 (3 años)</div>
+            </div>
+            <div>
+              <div class="hero__stat-value">100%</div>
+              <div class="hero__stat-label">Trámites sin ir a agencia</div>
+            </div>
+            <div>
+              <div class="hero__stat-value">24/7</div>
+              <div class="hero__stat-label">Estado de cuenta y Chatin</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero__visual">
+          <div class="hero__image-card">
+            <img src="./assets/images/hero.jpg" alt="Pareja peruana planificando su jubilación desde casa con VíaFuturo AFP" class="hero__image" width="1024" height="572">
+          </div>
+          <div class="hero__float-card">
+            <div class="hero__float-info">
+              <div class="hero__float-icon">
+                <i data-lucide="shield-check" width="22" height="22"></i>
+              </div>
+              <div>
+                <div class="hero__float-title">Validación Biométrica Digital</div>
+                <div class="hero__float-sub">Afíliate o traspásate en minutos con tu DNI</div>
+              </div>
+            </div>
+            <button type="button" class="btn btn-accent btn-sm" data-open-modal="modal-private">
+              Ver mi saldo
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Productos y Servicios: 4 Multifondos + Voluntarios + Seguros -->
+    <section id="multifondos" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-badge">Portafolio Previsional</span>
+          <h2 class="section-title">Multifondos y soluciones para cada etapa</h2>
+          <p class="section-subtitle">
+            Elige el nivel de riesgo y rentabilidad que mejor se adapte a tu edad y metas, con respaldo fiduciario y supervisión permanente de la SBS.
+          </p>
+        </div>
+
+        <div class="filter-bar" role="tablist" aria-label="Filtrar productos y servicios">
+          <button type="button" class="filter-btn is-active" data-filter="all">Todos</button>
+          <button type="button" class="filter-btn" data-filter="multifondos">4 Multifondos</button>
+          <button type="button" class="filter-btn" data-filter="voluntario">Aportes Voluntarios</button>
+          <button type="button" class="filter-btn" data-filter="proteccion">Protección y Pensión</button>
+        </div>
+
+        <div class="cards-grid">
+          <!-- Fondo 0 -->
+          <article class="product-card" data-category="multifondos">
+            <div>
+              <div class="product-card__top">
+                <div class="product-card__icon">
+                  <i data-lucide="lock" width="22" height="22"></i>
+                </div>
+                <span class="product-card__tag">Riesgo Ultra Bajo</span>
+              </div>
+              <h3 class="product-card__title">Fondo 0 — Protección</h3>
+              <p class="product-card__desc">
+                Orientado a afiliados mayores de 60 años o próximos a jubilarse que priorizan preservar su capital sin volatilidad.
+              </p>
+              <ul class="product-card__list">
+                <li><i data-lucide="check-circle-2" width="16" height="16"></i> 100% renta fija de corto plazo</li>
+                <li><i data-lucide="check-circle-2" width="16" height="16"></i> Alta liquidez para trámite de pensión</li>
+              </ul>
+            </div>
+            <div>
+              <div class="product-card__metrics">
+                <span>Rentabilidad ref.</span>
+                <span class="product-card__metric-val">4.95% anual</span>
+              </div>
+              <div class="product-card__actions">
+                <button type="button" class="btn btn-outline btn-sm" data-product-detail="fondo0">Ver detalle</button>
+                <button type="button" class="btn btn-primary btn-sm" data-select-fund="0">Simular</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Fondo 1 -->
+          <article class="product-card" data-category="multifondos">
+            <div>
+              <div class="product-card__top">
+                <div class="product-card__icon">
+                  <i data-lucide="shield" width="22" height="22"></i>
+                </div>
+                <span class="product-card__tag">Conservador</span>
+              </div>
+              <h3 class="product-card__title">Fondo 1 — Preservación</h3>
+              <p class="product-card__desc">
+                Ideal para quienes están a pocos años de jubilarse y buscan crecimiento estable con baja exposición a variaciones.
+              </p>
+              <ul class="product-card__list">
+                <li><i data-lucide="check-circle-2" width="16" height="16"></i> Hasta 90% en bonos y renta fija</li>
+                <li><i data-lucide="check-circle-2" width="16" height="16"></i> Cambio gratuito en Zona Privada</li>
+              </ul>
+            </div>
+            <div>
+              <div class="product-card__metrics">
+                <span>Rentabilidad ref.</span>
+                <span class="product-card__metric-val">6.40% anual</span>
+              </div>
+              <div class="product-card__actions">
+                <button type="button" class="btn btn-outline btn-sm" data-product-detail="fondo1">Ver detalle</button>
+                <button type="button" class="btn btn-primary btn-sm" data-select-fund="1">Simular</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Fondo 2 -->
+          <article class="product-card" data-category="multifondos">
+            <div>
+              <div class="product-card__top">
+                <div class="product-card__icon product-card__icon--mint">
+                  <i data-lucide="trending-up" width="22" height="22"></i>
+                </div>
+                <span class="product-card__tag product-card__tag--highlight">Más elegido</span>
+              </div>
+              <h3 class="product-card__title">Fondo 2 — Mixto</h3>
+              <p class="product-card__desc">
+                Equilibrio inteligente entre crecimiento de largo plazo y estabilidad. Recomendado para afiliados de 30 a 55 años.
+              </p>
+              <ul class="product-card__list">
+                <li><i data-lucide="check-circle-2" width="16" height="16"></i> Portafolio global diversificado</li>
+                <li><i data-lucide="check-circle-2" width="16" height="16"></i> Supera promedio mercado SBS</li>
+              </ul>
+            </div>
+            <div>
+              <div class="product-card__metrics">
+                <span>Rentabilidad ref.</span>
+                <span class="product-card__metric-val">8.45% anual</span>
+              </div>
+              <div class="product-card__actions">
+                <button type="button" class="btn btn-outline btn-sm" data-product-detail="fondo2">Ver detalle</button>
+                <button type="button" class="btn btn-primary btn-sm" data-select-fund="2">Simular</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Fondo 3 -->
+          <article class="product-card" data-category="multifondos">
+            <div>
+              <div class="product-card__top">
+                <div class="product-card__icon">
+                  <i data-lucide="rocket" width="22" height="22"></i>
+                </div>
+                <span class="product-card__tag">Crecimiento</span>
+              </div>
+              <h3 class="product-card__title">Fondo 3 — Apreciación</h3>
+              <p class="product-card__desc">
+                Maximiza el potencial de tu pensión aprovechando un horizonte largo en acciones globales y activos de crecimiento.
+              </p>
+              <ul class="product-card__list">
+                <li><i data-lucide="check-circle-2" width="16" height="16"></i> Hasta 80% en renta variable</li>
+                <li><i data-lucide="check-circle-2" width="16" height="16"></i> Ideal para jóvenes profesionales</li>
+              </ul>
+            </div>
+            <div>
+              <div class="product-card__metrics">
+                <span>Rentabilidad ref.</span>
+                <span class="product-card__metric-val">10.20% anual</span>
+              </div>
+              <div class="product-card__actions">
+                <button type="button" class="btn btn-outline btn-sm" data-product-detail="fondo3">Ver detalle</button>
+                <button type="button" class="btn btn-primary btn-sm" data-select-fund="3">Simular</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Aportes Voluntarios -->
+          <article class="product-card" data-category="voluntario">
+            <div>
+              <div class="product-card__top">
+                <div class="product-card__icon product-card__icon--mint">
+                  <i data-lucide="wallet" width="22" height="22"></i>
+                </div>
+                <span class="product-card__tag product-card__tag--highlight">Libre disponibilidad</span>
+              </div>
+              <h3 class="product-card__title">Aportes Voluntarios</h3>
+              <p class="product-card__desc">
+                Invierte con o sin fin previsional como un fondo mutuo institucional. Recarga al instante con Yape, Plin o tarjeta.
+              </p>
+              <ul class="product-card__list">
+                <li><i data-lucide="check-circle-2" width="16" height="16"></i> Sin monto mínimo de apertura</li>
+                <li><i data-lucide="check-circle-2" width="16" height="16"></i> Retiros en línea (Sin Fin Previsional)</li>
+              </ul>
+            </div>
+            <div>
+              <div class="product-card__metrics">
+                <span>Canales de pago</span>
+                <span class="product-card__metric-val">Yape / Plin / Web</span>
+              </div>
+              <div class="product-card__actions">
+                <button type="button" class="btn btn-outline btn-sm" data-product-detail="voluntario">Ver detalle</button>
+                <button type="button" class="btn btn-accent btn-sm" data-open-modal="modal-private">Aportar ahora</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Seguros y Modalidades -->
+          <article class="product-card" data-category="proteccion">
+            <div>
+              <div class="product-card__top">
+                <div class="product-card__icon">
+                  <i data-lucide="heart-handshake" width="22" height="22"></i>
+                </div>
+                <span class="product-card__tag">Cobertura Familiar</span>
+              </div>
+              <h3 class="product-card__title">Seguros y Pensión</h3>
+              <p class="product-card__desc">
+                Protección ante invalidez, pensión de sobrevivencia para tus beneficiarios y cobertura de gastos de sepelio.
+              </p>
+              <ul class="product-card__list">
+                <li><i data-lucide="check-circle-2" width="16" height="16"></i> Retiro Programado o Renta Vitalicia</li>
+                <li><i data-lucide="check-circle-2" width="16" height="16"></i> Asesoría gratuita en trámites</li>
+              </ul>
+            </div>
+            <div>
+              <div class="product-card__metrics">
+                <span>Regulación</span>
+                <span class="product-card__metric-val">Seguro SIS - SBS</span>
+              </div>
+              <div class="product-card__actions">
+                <button type="button" class="btn btn-outline btn-sm" data-product-detail="seguros">Ver detalle</button>
+                <button type="button" class="btn btn-primary btn-sm" data-open-modal="modal-videocall">Asesoría</button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Simulador de Pensión y Comparador SBS -->
+    <section id="simulador" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-badge section-badge--mint">Herramientas Interactivas</span>
+          <h2 class="section-title">Proyecta tu pensión y compara nuestra rentabilidad</h2>
+          <p class="section-subtitle">
+            Calcula cuánto podrías acumular hasta tu jubilación y revisa nuestro desempeño frente al promedio del mercado regulado por la SBS.
+          </p>
+        </div>
+
+        <div class="workspace-grid">
+          <!-- Formulario del Simulador -->
+          <div class="panel">
+            <h3 class="panel__title">Simulador de Pensión VíaFuturo</h3>
+            <p class="panel__subtitle">
+              Ajusta tus datos para visualizar el impacto del multifondo y de los aportes voluntarios.
+            </p>
+
+            <form id="simulator-form" novalidate>
+              <div class="form-grid form-grid--2">
+                <div class="field">
+                  <label for="sim-age">Edad actual (años)</label>
+                  <input type="number" id="sim-age" value="32" min="18" max="64" required>
+                  <span class="field__error">Ingresa una edad entre 18 y 64 años.</span>
+                </div>
+
+                <div class="field">
+                  <label for="sim-retire-age">Edad estimada de jubilación</label>
+                  <input type="number" id="sim-retire-age" value="65" min="50" max="75" required>
+                  <span class="field__error">Debe ser mayor a tu edad actual (máx. 75).</span>
+                </div>
+
+                <div class="field">
+                  <label for="sim-salary">Sueldo mensual bruto (S/)</label>
+                  <input type="number" id="sim-salary" value="3800" min="1025" step="100" required>
+                  <span class="field__error">Ingresa un sueldo mínimo de S/ 1,025.</span>
+                </div>
+
+                <div class="field">
+                  <label for="sim-balance">Saldo actual en tu CIC (S/)</label>
+                  <input type="number" id="sim-balance" value="28500" min="0" step="500" required>
+                  <span class="field__error">Ingresa un saldo válido (0 o mayor).</span>
+                </div>
+
+                <div class="field">
+                  <label for="sim-fund">Multifondo elegido</label>
+                  <select id="sim-fund">
+                    <option value="0">Fondo 0 — Protección (4.9% anual)</option>
+                    <option value="1">Fondo 1 — Conservador (6.4% anual)</option>
+                    <option value="2" selected>Fondo 2 — Mixto (8.45% anual)</option>
+                    <option value="3">Fondo 3 — Crecimiento (10.2% anual)</option>
+                  </select>
+                </div>
+
+                <div class="field">
+                  <label for="sim-voluntary">Aporte voluntario mensual (S/)</label>
+                  <input type="number" id="sim-voluntary" value="150" min="0" step="50">
+                  <span class="field__hint">Opcional: suma S/ extra al mes.</span>
+                </div>
+              </div>
+
+              <div style="margin-top: 20px; display: flex; gap: 12px; flex-wrap: wrap;">
+                <button type="submit" class="btn btn-primary">
+                  <i data-lucide="refresh-cw" width="16" height="16"></i>
+                  Recalcular proyección
+                </button>
+                <button type="button" class="btn btn-outline" data-open-modal="modal-videocall">
+                  Revisar con un asesor
+                </button>
+              </div>
+            </form>
+          </div>
+
+          <!-- Resultado en tiempo real -->
+          <div class="sim-result" aria-live="polite">
+            <div class="sim-result__label">Pensión mensual estimada</div>
+            <div class="sim-result__amount" id="sim-out-pension">S/ 3,240 / mes</div>
+            <p class="sim-result__sub">
+              Calculado bajo modalidad referencial de Retiro Programado en soles.
+            </p>
+
+            <div class="sim-result__cards">
+              <div class="sim-mini-card">
+                <div class="sim-mini-card__k">Fondo acumulado estimado</div>
+                <div class="sim-mini-card__v" id="sim-out-fund">S/ 680,400</div>
+              </div>
+              <div class="sim-mini-card">
+                <div class="sim-mini-card__k">Horizonte de inversión</div>
+                <div class="sim-mini-card__v" id="sim-out-years">33 años</div>
+              </div>
+            </div>
+
+            <div class="sim-bar-wrap">
+              <div style="font-size: 0.82rem; font-weight: 700;">Composición estimada del fondo</div>
+              <div class="sim-bar">
+                <div class="sim-bar__aportes" id="sim-bar-contrib" style="width: 30%;"></div>
+                <div class="sim-bar__rentabilidad" id="sim-bar-gain" style="width: 70%;"></div>
+              </div>
+              <div class="sim-bar-legend">
+                <span id="sim-pct-contrib">Aportes: 30%</span>
+                <span id="sim-pct-gain">Rentabilidad: 70%</span>
+              </div>
+            </div>
+
+            <button type="button" class="btn btn-accent" style="width: 100%;" data-open-modal="modal-onboarding">
+              Quiero afiliarme o traspasarme
+            </button>
+            <p class="sim-disclaimer">
+              * Simulación referencial educativa. La rentabilidad histórica no garantiza resultados futuros.
+            </p>
+          </div>
+        </div>
+
+        <!-- Comparador SBS -->
+        <div class="panel sbs-panel">
+          <div class="sbs-header">
+            <div>
+              <h3 class="panel__title">Comparador de Rentabilidad Histórica (Referencia SBS)</h3>
+              <p class="panel__subtitle" style="margin-bottom: 0;">
+                Rentabilidad nominal anualizada por multifondo frente al promedio del Sistema Privado de Pensiones.
+              </p>
+            </div>
+            <div class="filter-bar" style="margin-bottom: 0;">
+              <button type="button" class="filter-btn" data-sbs-period="1y">1 año</button>
+              <button type="button" class="filter-btn is-active" data-sbs-period="3y">3 años</button>
+              <button type="button" class="filter-btn" data-sbs-period="5y">5 años</button>
+            </div>
+          </div>
+
+          <div class="sbs-table-wrap">
+            <table class="sbs-table">
+              <thead>
+                <tr>
+                  <th>Multifondo</th>
+                  <th>VíaFuturo AFP</th>
+                  <th>Promedio Mercado SBS</th>
+                  <th>Diferencia</th>
+                </tr>
+              </thead>
+              <tbody id="sbs-table-body"></tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sección Empresas (AFPnet) -->
+    <section id="empresas" class="section">
+      <div class="container">
+        <div class="empresas-box">
+          <div>
+            <span class="section-badge">Portal Empleadores</span>
+            <h2 class="section-title">Cumplimiento ágil para tu empresa con AFPnet</h2>
+            <p class="section-subtitle">
+              Simplificamos la gestión de planillas previsionales para recursos humanos y estudios contables, con trazabilidad total y cero papeleo.
+            </p>
+
+            <div class="empresas-features">
+              <div class="empresas-feat">
+                <i data-lucide="file-spreadsheet" width="20" height="20"></i>
+                <div>
+                  <strong>Declaración de planillas</strong>
+                  <span>Carga y validación mensual en minutos.</span>
+                </div>
+              </div>
+              <div class="empresas-feat">
+                <i data-lucide="search-check" width="20" height="20"></i>
+                <div>
+                  <strong>Consulta de deudas</strong>
+                  <span>Control de aportes devengados en tiempo real.</span>
+                </div>
+              </div>
+              <div class="empresas-feat">
+                <i data-lucide="award" width="20" height="20"></i>
+                <div>
+                  <strong>Certificado de No Adeudo</strong>
+                  <span>Emisión digital instantánea con código verificable.</span>
+                </div>
+              </div>
+              <div class="empresas-feat">
+                <i data-lucide="headphones" width="20" height="20"></i>
+                <div>
+                  <strong>Ejecutivos dedicados</strong>
+                  <span>Soporte directo para empresas en Lima y provincias.</span>
+                </div>
+              </div>
+            </div>
+
+            <div style="display: flex; gap: 12px; flex-wrap: wrap;">
+              <button type="button" class="btn btn-primary" data-open-modal="modal-afpnet">
+                <i data-lucide="building-2" width="17" height="17"></i>
+                Ingresar a AFPnet (Demo)
+              </button>
+              <button type="button" class="btn btn-outline" data-open-modal="modal-videocall">
+                Solicitar capacitación
+              </button>
+            </div>
+          </div>
+
+          <div class="empresas-card">
+            <h3 style="font-size: 1.1rem; font-weight: 800; margin-bottom: 10px; color: var(--color-heading);">
+              ¿Qué necesitas para declarar en AFPnet?
+            </h3>
+            <ul class="product-card__list" style="margin-bottom: 16px;">
+              <li><i data-lucide="check-circle-2" width="16" height="16"></i> RUC activo de la empresa empleadora.</li>
+              <li><i data-lucide="check-circle-2" width="16" height="16"></i> Archivo Excel/TXT con la planilla mensual de trabajadores.</li>
+              <li><i data-lucide="check-circle-2" width="16" height="16"></i> Pago electrónico mediante bancos autorizados o ticket de pago.</li>
+            </ul>
+            <p style="font-size: 0.84rem; color: var(--color-text-muted);">
+              Vencimiento regular: dentro de los primeros 5 días hábiles del mes siguiente al devengue.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Beneficios y Nosotros -->
+    <section id="nosotros" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-badge">Nosotros y Transparencia</span>
+          <h2 class="section-title">Por qué miles de peruanos confían su futuro a VíaFuturo AFP</h2>
+          <p class="section-subtitle">
+            Combinamos solidez fiduciaria bajo normas de la SBS con una experiencia digital cercana y sin fricciones desde nuestra sede en San Martín de Porres, Lima.
+          </p>
+        </div>
+
+        <div class="benefits-grid">
+          <div class="benefit-card">
+            <div class="benefit-card__icon">
+              <i data-lucide="landmark" width="22" height="22"></i>
+            </div>
+            <h3>Respaldo y Regulación SBS</h3>
+            <p>Tu Cuenta Individual de Capitalización (CIC) es inembargable y está separada del patrimonio de la AFP.</p>
+          </div>
+          <div class="benefit-card">
+            <div class="benefit-card__icon">
+              <i data-lucide="smartphone" width="22" height="22"></i>
+            </div>
+            <h3>Autogestión 100% Digital</h3>
+            <p>Consulta saldos, cambia de fondo, aporta con Yape o Plin y descarga constancias sin hacer colas.</p>
+          </div>
+          <div class="benefit-card">
+            <div class="benefit-card__icon">
+              <i data-lucide="percent" width="22" height="22"></i>
+            </div>
+            <h3>Comisiones Transparentes</h3>
+            <p>Estructura clara y competitiva enfocada en maximizar el retorno neto de tus ahorros previsionales.</p>
+          </div>
+          <div class="benefit-card">
+            <div class="benefit-card__icon">
+              <i data-lucide="video" width="22" height="22"></i>
+            </div>
+            <h3>Asesoría Humana Cercana</h3>
+            <p>Atención por videollamada, agencia en San Martín de Porres y asistencia inmediata 24/7 con Chatin.</p>
+          </div>
+        </div>
+
+        <div class="story-grid">
+          <article class="story-card">
+            <img src="./assets/images/asesoria.jpg" alt="Asesora financiera de VíaFuturo AFP atendiendo por videollamada" class="story-card__img">
+            <div class="story-card__body">
+              <h3>Videollamadas de Asesoría</h3>
+              <p>¿Dudas sobre jubilación anticipada, Bono de Reconocimiento o cambio de fondo? Conversa cara a cara con un especialista.</p>
+              <button type="button" class="btn btn-outline btn-sm" data-open-modal="modal-videocall" style="align-self: flex-start;">
+                Agendar videollamada
+              </button>
+            </div>
+          </article>
+
+          <article class="story-card">
+            <img src="./assets/images/jubilacion.jpg" alt="Pareja jubilada disfrutando su retiro en un parque de Lima" class="story-card__img">
+            <div class="story-card__body">
+              <h3>Planifica una jubilación tranquila</h3>
+              <p>Conoce las modalidades de pensión disponibles y asegura la protección económica de tu familia desde hoy.</p>
+              <a href="#simulador" class="btn btn-primary btn-sm" style="align-self: flex-start;">
+                Proyectar mi futuro
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Preguntas Frecuentes -->
+    <section id="preguntas" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-badge">Centro de Ayuda</span>
+          <h2 class="section-title">Preguntas frecuentes sobre tu AFP</h2>
+          <p class="section-subtitle">
+            Resolvemos las consultas más importantes sobre jubilación, beneficiarios, invalidez, Bono de Reconocimiento y traspasos.
+          </p>
+        </div>
+
+        <div class="faq-search">
+          <i data-lucide="search" width="18" height="18"></i>
+          <input type="search" id="faq-search-input" placeholder="Buscar tema (ej. jubilación, bono, traspaso, beneficiarios...)" aria-label="Buscar en preguntas frecuentes">
+        </div>
+
+        <div class="faq-list">
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span>¿Qué debo hacer si estoy próximo a jubilarme?</span>
+              <i data-lucide="chevron-down" width="20" height="20"></i>
+            </button>
+            <div class="faq-content">
+              <div class="faq-content__inner">
+                Verifica tus aportes y beneficiarios en Zona Privada, solicita tu Estimado de Pensión para comparar Retiro Programado, Renta Vitalicia o retiro de hasta el 95.5% (según normativa vigente) y agenda una videollamada gratuita con un asesor previsional.
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span>¿Qué deben hacer los beneficiarios si el afiliado falleció?</span>
+              <i data-lucide="chevron-down" width="20" height="20"></i>
+            </button>
+            <div class="faq-content">
+              <div class="faq-content__inner">
+                Los beneficiarios (cónyuge/concubino, hijos menores o mayores incapacitados, o padres dependientes) deben presentar el acta de defunción y documentos que acrediten el vínculo para iniciar la Pensión de Sobrevivencia y el reembolso de Gastos de Sepelio. Si no hay beneficiarios, el fondo pasa a los herederos legales.
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span>¿Qué corresponde si un afiliado es declarado persona no apta para seguir trabajando?</span>
+              <i data-lucide="chevron-down" width="20" height="20"></i>
+            </button>
+            <div class="faq-content">
+              <div class="faq-content__inner">
+                Debe solicitar la evaluación ante el Comité Médico de las AFP (COMAFP). Con un dictamen de menoscabo igual o superior al 50%, accede a una Pensión de Invalidez (parcial o total), complementada por el Seguro de Invalidez y Sobrevivencia (SIS) si cumple con los aportes previos requeridos.
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span>¿Cómo funciona el Bono de Reconocimiento (ONP a AFP)?</span>
+              <i data-lucide="chevron-down" width="20" height="20"></i>
+            </button>
+            <div class="faq-content">
+              <div class="faq-content__inner">
+                Es un título emitido por la ONP que reconoce los aportes realizados al Sistema Nacional de Pensiones antes de tu traslado al SPP (Bonos 1992, 1996 o 2001). Se actualiza por inflación y se integra a tu fondo al momento de la jubilación, invalidez o fallecimiento.
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span>¿Cómo me traspaso a VíaFuturo AFP o hacia otra AFP?</span>
+              <i data-lucide="chevron-down" width="20" height="20"></i>
+            </button>
+            <div class="faq-content">
+              <div class="faq-content__inner">
+                El traspaso es 100% digital y gratuito. Si deseas venir a VíaFuturo AFP, presiona &#34;Afíliate o Traspásate&#34; y completa la validación biométrica con tu DNI. Si deseas ir a otra AFP, realizas el trámite en la plataforma de la AFP de destino manteniendo intacto tu fondo acumulado.
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Pie de Página Institucional -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div>
+          <div class="brand" style="margin-bottom: 14px;">
+            <img src="./assets/icons/logo.svg" alt="VíaFuturo AFP" class="brand__logo">
+            <div class="brand__text">
+              <span class="brand__name" style="color: #FFFFFF;">VíaFuturo <span>AFP</span></span>
+              <span class="brand__slogan" style="color: #94A3B8;">Tu mañana, claro desde hoy</span>
+            </div>
+          </div>
+          <p style="font-size: 0.88rem; margin-bottom: 12px;">
+            Administradora de Fondos de Pensiones supervisada por la Superintendencia de Banca, Seguros y AFP (SBS).
+          </p>
+          <p style="font-size: 0.84rem; color: #94A3B8;">
+            Sede Principal: Av. Alfredo Mendiola 3450, San Martín de Porres, Lima, Perú.
+          </p>
+        </div>
+
+        <div>
+          <h3 class="footer__title">Canales de Atención</h3>
+          <ul class="footer__links">
+            <li>Central Lima: (01) 640-9000</li>
+            <li>Correo: atencion@viafuturoafp.pe</li>
+            <li>Lun a Vie: 8:30 a.m. – 6:00 p.m.</li>
+            <li>Sábados: 9:00 a.m. – 1:00 p.m.</li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer__title">Transparencia y Legal</h3>
+          <ul class="footer__links">
+            <li><a href="#simulador">Indicadores y Rentabilidad SBS</a></li>
+            <li><a href="#multifondos">Comisiones y Multifondos</a></li>
+            <li><button type="button" data-open-modal="modal-privacy">Políticas de Privacidad</button></li>
+            <li><button type="button" data-open-modal="modal-terms">Términos y Condiciones</button></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer__title">Atención Ciudadana</h3>
+          <p style="font-size: 0.84rem; margin-bottom: 8px;">
+            Registra tus consultas o reclamos de forma virtual:
+          </p>
+          <button type="button" class="footer__reclamo" data-open-modal="modal-reclamo" aria-label="Abrir Libro de Reclamaciones Virtual">
+            <img src="./assets/icons/libro-reclamaciones.svg" alt="Libro de Reclamaciones Virtual">
+          </button>
+        </div>
+      </div>
+
+      <div class="footer__bottom">
+        <span>© 2026 VíaFuturo AFP S.A. — Prototipo demostrativo con datos ficticios.</span>
+        <div class="footer__socials" aria-label="Redes sociales">
+          <a href="https://www.linkedin.com/" class="social-link" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn (sitio externo, perfil ficticio)"><i data-lucide="linkedin" width="16" height="16"></i></a>
+          <a href="https://www.facebook.com/" class="social-link" target="_blank" rel="noopener noreferrer" aria-label="Facebook (sitio externo, perfil ficticio)"><i data-lucide="facebook" width="16" height="16"></i></a>
+          <a href="https://www.youtube.com/" class="social-link" target="_blank" rel="noopener noreferrer" aria-label="YouTube (sitio externo, perfil ficticio)"><i data-lucide="youtube" width="16" height="16"></i></a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ========================================================================
+       Modales Interactivos (Operaciones Simuladas)
+       ======================================================================== -->
+
+  <!-- Modal: Mi Cuenta / Zona Privada -->
+  <div id="modal-private" class="modal-backdrop" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modal-private-title">
+    <div class="modal">
+      <div class="modal__header">
+        <h2 id="modal-private-title" class="modal__title">Mi Cuenta / Zona Privada (Demo)</h2>
+        <button type="button" class="modal__close" data-close-modal aria-label="Cerrar">
+          <i data-lucide="x" width="18" height="18"></i>
+        </button>
+      </div>
+      <div class="modal__body">
+        <div class="demo-banner">
+          <i data-lucide="info" width="18" height="18"></i>
+          Entorno de demostración con datos ficticios. No se ejecutan operaciones reales.
+        </div>
+
+        <div class="private-tabs" role="tablist">
+          <button type="button" class="private-tab is-active" data-private-tab="pane-resumen">Saldo y Estado</button>
+          <button type="button" class="private-tab" data-private-tab="pane-fondo">Cambio de Fondo</button>
+          <button type="button" class="private-tab" data-private-tab="pane-voluntario">Aporte Yape/Plin</button>
+        </div>
+
+        <div id="pane-resumen" class="private-pane is-active">
+          <div style="background: var(--color-bg-alt); padding: 18px; border-radius: 12px; margin-bottom: 16px;">
+            <div style="font-size: 0.82rem; color: var(--color-text-muted);">Afiliado Demo: Lucía Mendoza Paredes (CUSPP: 6184920LMPR3)</div>
+            <div style="font-size: 1.9rem; font-weight: 800; color: var(--color-primary); margin: 6px 0;" id="private-balance">S/ 68,450</div>
+            <div style="font-size: 0.88rem;">Fondo asignado actual: <strong id="private-current-fund">Fondo 2</strong> • Rentabilidad acumulada: <strong style="color: var(--color-accent-dark);">+S/ 14,920</strong></div>
+          </div>
+          <button type="button" id="btn-download-statement" class="btn btn-outline">
+            <i data-lucide="file-text" width="16" height="16"></i>
+            Generar Estado de Cuenta (Demo)
+          </button>
+        </div>
+
+        <div id="pane-fondo" class="private-pane">
+          <div class="field" style="margin-bottom: 16px;">
+            <label for="private-fund-select">Selecciona tu nuevo multifondo</label>
+            <select id="private-fund-select">
+              <option value="1">Fondo 1 — Conservador</option>
+              <option value="2" selected>Fondo 2 — Mixto</option>
+              <option value="3">Fondo 3 — Crecimiento</option>
+            </select>
+          </div>
+          <button type="button" id="btn-switch-fund" class="btn btn-primary">
+            Confirmar cambio de fondo (Demo)
+          </button>
+        </div>
+
+        <div id="pane-voluntario" class="private-pane">
+          <form id="voluntary-deposit-form" class="form-grid">
+            <div class="field">
+              <label for="voluntary-amount">Monto a aportar (S/)</label>
+              <input type="number" id="voluntary-amount" min="10" step="10" placeholder="Ej. 200" required>
+            </div>
+            <div class="field">
+              <label for="voluntary-method">Medio de pago simulado</label>
+              <select id="voluntary-method">
+                <option value="Yape">Yape</option>
+                <option value="Plin">Plin</option>
+                <option value="Tarjeta Débito/Crédito">Tarjeta Débito/Crédito</option>
+              </select>
+            </div>
+            <button type="submit" class="btn btn-accent">Realizar aporte simulado</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal: Afíliate o Traspásate -->
+  <div id="modal-onboarding" class="modal-backdrop" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modal-onboarding-title">
+    <div class="modal">
+      <div class="modal__header">
+        <h2 id="modal-onboarding-title" class="modal__title">Afíliate o Traspásate 100% Online</h2>
+        <button type="button" class="modal__close" data-close-modal aria-label="Cerrar">
+          <i data-lucide="x" width="18" height="18"></i>
+        </button>
+      </div>
+      <div class="modal__body">
+        <div class="demo-banner">
+          <i data-lucide="shield-alert" width="18" height="18"></i>
+          Formulario de demostración. No ingreses datos personales reales ni sensibles.
+        </div>
+        <form id="onboarding-form" class="form-grid" novalidate>
+          <div class="field">
+            <label for="onb-type">Tipo de solicitud</label>
+            <select id="onb-type" required>
+              <option value="afiliacion">Primera afiliación al SPP</option>
+              <option value="traspaso">Traspaso a VíaFuturo AFP</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="onb-dni">Documento de Identidad (ficticio)</label>
+            <input type="text" id="onb-dni" placeholder="Ej. 00001234" required>
+            <span class="field__error">Este campo es obligatorio.</span>
+          </div>
+          <div class="field">
+            <label for="onb-name">Nombre y Apellido</label>
+            <input type="text" id="onb-name" placeholder="Ej. Carlos Pérez" required>
+            <span class="field__error">Ingresa un nombre referencial.</span>
+          </div>
+          <div class="field">
+            <label for="onb-email">Correo electrónico</label>
+            <input type="email" id="onb-email" placeholder="ejemplo@correo.pe" required>
+            <span class="field__error">Ingresa un correo válido.</span>
+          </div>
+          <button type="submit" class="btn btn-primary">Simular validación biométrica y enviar</button>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal: AFPnet Empleadores -->
+  <div id="modal-afpnet" class="modal-backdrop" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modal-afpnet-title">
+    <div class="modal">
+      <div class="modal__header">
+        <h2 id="modal-afpnet-title" class="modal__title">Acceso Empleadores — AFPnet (Demo)</h2>
+        <button type="button" class="modal__close" data-close-modal aria-label="Cerrar">
+          <i data-lucide="x" width="18" height="18"></i>
+        </button>
+      </div>
+      <div class="modal__body">
+        <div class="demo-banner">
+          <i data-lucide="info" width="18" height="18"></i>
+          Simulación operativa para empleadores. No realiza declaraciones reales ante AFPnet.
+        </div>
+        <form id="afpnet-form" class="form-grid" novalidate>
+          <div class="field">
+            <label for="afpnet-ruc">RUC de la empresa (ficticio)</label>
+            <input type="text" id="afpnet-ruc" placeholder="Ej. 20000000001" required>
+            <span class="field__error">Ingresa un RUC referencial.</span>
+          </div>
+          <div class="field">
+            <label for="afpnet-action">Operación a simular</label>
+            <select id="afpnet-action" required>
+              <option value="planilla">Declarar planilla mensual</option>
+              <option value="deuda">Consultar estado de deuda</option>
+              <option value="certificado">Emitir Certificado de No Adeudo</option>
+            </select>
+          </div>
+          <button type="submit" class="btn btn-primary">Ejecutar consulta simulada</button>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal: Agendar Videollamada -->
+  <div id="modal-videocall" class="modal-backdrop" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modal-videocall-title">
+    <div class="modal">
+      <div class="modal__header">
+        <h2 id="modal-videocall-title" class="modal__title">Agendar Videollamada de Asesoría</h2>
+        <button type="button" class="modal__close" data-close-modal aria-label="Cerrar">
+          <i data-lucide="x" width="18" height="18"></i>
+        </button>
+      </div>
+      <div class="modal__body">
+        <div class="demo-banner">
+          <i data-lucide="video" width="18" height="18"></i>
+          Reserva simulada de atención personalizada.
+        </div>
+        <form id="videocall-form" class="form-grid" novalidate>
+          <div class="field">
+            <label for="vc-name">Nombre completo</label>
+            <input type="text" id="vc-name" placeholder="Ej. Ana Torres" required>
+            <span class="field__error">Campo obligatorio.</span>
+          </div>
+          <div class="field">
+            <label for="vc-topic">Tema de consulta</label>
+            <select id="vc-topic" required>
+              <option value="jubilacion">Trámite de jubilación</option>
+              <option value="bono">Bono de Reconocimiento</option>
+              <option value="beneficiarios">Pensión de sobrevivencia / invalidez</option>
+              <option value="traspaso">Afiliación o traspaso</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="vc-date">Fecha preferida</label>
+            <input type="date" id="vc-date" required>
+            <span class="field__error">Selecciona una fecha.</span>
+          </div>
+          <button type="submit" class="btn btn-primary">Confirmar cita (Demo)</button>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal: Libro de Reclamaciones -->
+  <div id="modal-reclamo" class="modal-backdrop" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modal-reclamo-title">
+    <div class="modal">
+      <div class="modal__header">
+        <h2 id="modal-reclamo-title" class="modal__title">Libro de Reclamaciones Virtual</h2>
+        <button type="button" class="modal__close" data-close-modal aria-label="Cerrar">
+          <i data-lucide="x" width="18" height="18"></i>
+        </button>
+      </div>
+      <div class="modal__body">
+        <div class="demo-banner">
+          <i data-lucide="book-open" width="18" height="18"></i>
+          Registro simulado conforme al Código de Protección al Consumidor.
+        </div>
+        <form id="reclamo-form" class="form-grid" novalidate>
+          <div class="field">
+            <label for="rec-type">Tipo</label>
+            <select id="rec-type" required>
+              <option value="reclamo">Reclamo</option>
+              <option value="queja">Queja</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="rec-name">Nombre del ciudadano</label>
+            <input type="text" id="rec-name" placeholder="Ej. Luis Gómez" required>
+            <span class="field__error">Campo obligatorio.</span>
+          </div>
+          <div class="field">
+            <label for="rec-detail">Detalle de la solicitud</label>
+            <textarea id="rec-detail" rows="3" placeholder="Describe tu consulta o reclamo..." required></textarea>
+            <span class="field__error">Ingresa una descripción.</span>
+          </div>
+          <button type="submit" class="btn btn-primary">Registrar hoja simulada</button>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal: Detalle de Producto -->
+  <div id="modal-product" class="modal-backdrop" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="product-detail-title">
+    <div class="modal">
+      <div class="modal__header">
+        <h2 id="product-detail-title" class="modal__title">Detalle del Producto</h2>
+        <button type="button" class="modal__close" data-close-modal aria-label="Cerrar">
+          <i data-lucide="x" width="18" height="18"></i>
+        </button>
+      </div>
+      <div id="product-detail-body" class="modal__body"></div>
+    </div>
+  </div>
+
+  <div id="modal-privacy" class="modal-backdrop" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modal-privacy-title">
+    <div class="modal">
+      <div class="modal__header">
+        <h2 id="modal-privacy-title" class="modal__title">Políticas de Privacidad</h2>
+        <button type="button" class="modal__close" data-close-modal aria-label="Cerrar">
+          <i data-lucide="x" width="18" height="18"></i>
+        </button>
+      </div>
+      <div class="modal__body legal-text">
+        <div class="demo-banner"><i data-lucide="info" width="18" height="18"></i>Texto ilustrativo de un prototipo educativo. No constituye un documento legal.</div>
+        <h3>Datos que tratamos</h3><p>Este prototipo no recopila ni envía información: todo se procesa localmente en tu navegador con datos ficticios.</p><h3>Uso de la información</h3><p>En una versión real, los datos personales se usarían solo para gestionar tu afiliación y trámites previsionales, conforme a la Ley N.° 29733 de Protección de Datos Personales.</p><h3>Tus derechos</h3><p>Podrías ejercer tus derechos de acceso, rectificación, cancelación y oposición escribiendo a atencion@viafuturoafp.pe (correo ficticio).</p>
+      </div>
+    </div>
+  </div>
+
+  <div id="modal-terms" class="modal-backdrop" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modal-terms-title">
+    <div class="modal">
+      <div class="modal__header">
+        <h2 id="modal-terms-title" class="modal__title">Términos y Condiciones</h2>
+        <button type="button" class="modal__close" data-close-modal aria-label="Cerrar">
+          <i data-lucide="x" width="18" height="18"></i>
+        </button>
+      </div>
+      <div class="modal__body legal-text">
+        <div class="demo-banner"><i data-lucide="info" width="18" height="18"></i>Texto ilustrativo de un prototipo educativo. No constituye un documento legal.</div>
+        <h3>Naturaleza del sitio</h3><p>VíaFuturo AFP es un prototipo demostrativo. Las operaciones, saldos, rentabilidades y trámites mostrados son simulados.</p><h3>Simulaciones</h3><p>Las proyecciones de pensión son referenciales. La rentabilidad pasada no garantiza resultados futuros.</p><h3>Asistente virtual</h3><p>Chatin responde con mensajes predefinidos y no reemplaza la asesoría de un especialista previsional.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Contenedor de notificaciones Toast -->
+  <div id="toast-container" class="toast-container" aria-live="polite"></div>
+
+  <!-- ========================================================================
+       Asistente Virtual Flotante: Chatin
+       ======================================================================== -->
+  <div id="chatbot-launcher-wrap" class="chatbot-launcher-wrap">
+    <div class="chatbot-tooltip">¿Necesitas ayuda?</div>
+    <button type="button" id="chatbot-fab" class="chatbot-fab" aria-label="Abrir chat con Chatin, asistente virtual" aria-expanded="false" aria-controls="chatbot-window">
+      <img src="./assets/icons/chatin.svg" alt="Chatin" class="chatbot-fab__avatar">
+    </button>
+  </div>
+
+  <section id="chatbot-window" class="chatbot-window" aria-label="Ventana de conversación con Chatin" aria-hidden="true">
+    <header class="chatbot-header">
+      <div class="chatbot-header__profile">
+        <img src="./assets/icons/chatin.svg" alt="Avatar de Chatin" class="chatbot-header__avatar">
+        <div>
+          <div class="chatbot-header__name">Chatin</div>
+          <div class="chatbot-header__status">
+            <span class="chatbot-status-dot"></span>
+            En línea • Asistente Virtual
+          </div>
+        </div>
+      </div>
+
+      <div class="chatbot-header__actions">
+        <button type="button" id="chatbot-new-btn" class="chatbot-icon-btn" title="Nueva conversación" aria-label="Iniciar nueva conversación">
+          <i data-lucide="rotate-ccw" width="16" height="16"></i>
+        </button>
+        <button type="button" id="chatbot-minimize-btn" class="chatbot-icon-btn" title="Minimizar" aria-label="Minimizar chat">
+          <i data-lucide="minus" width="16" height="16"></i>
+        </button>
+        <button type="button" id="chatbot-close-btn" class="chatbot-icon-btn" title="Cerrar" aria-label="Cerrar chat">
+          <i data-lucide="x" width="16" height="16"></i>
+        </button>
+      </div>
+    </header>
+
+    <div id="chatbot-messages" class="chatbot-messages" aria-live="polite"></div>
+
+    <form id="chatbot-form" class="chatbot-input-area">
+      <input type="text" id="chatbot-input" class="chatbot-input" placeholder="Escribe tu consulta aquí..." autocomplete="off" aria-label="Mensaje para Chatin">
+      <button type="submit" id="chatbot-send-btn" class="chatbot-send-btn" aria-label="Enviar mensaje">
+        <i data-lucide="send" width="17" height="17"></i>
+      </button>
+    </form>
+  </section>
+
+
+</body>
+</html>
